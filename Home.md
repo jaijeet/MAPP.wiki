@@ -12,7 +12,7 @@ MAPP is meant for quick and convenient _prototyping_ in a MATLAB/Octave environm
 MAPP has been developed at Berkeley in [Jaijeet Roychowdhury](http://potol.eecs.berkeley.edu/~jr/)'s group as an open source project released under the [GPL](http://www.gnu.org/licenses/gpl-3.0.html) on github. (Alternative licensing models are also available, please email <jr@berkeley.edu> for details.)  MAPP development has been funded primarily by the [NSF NEEDS project](http://needs.nanohub.org).
 
 There are two ways you can get MAPP:
-* `git clone https://github.com/jaijeet/MAPP.git` this repository (recommended); it should automatically check out the current release branch. Then follow the instructions in `0-README.` Note: this is best done in a Unix environment; it uses autoconf, make and other standard Unix tools to set up MAPP.
+* `git clone https://github.com/jaijeet/MAPP.git` (recommended); it should automatically check out and put you in the current release branch. Then follow the instructions in `0-README.` Note: this is best done in a Unix environment; it uses autoconf, make and other standard Unix tools to set up MAPP.
 * download a ["pre-built snapshot" for this release](http://potol.eecs.berkeley.edu/~jr/downloads/MAPP-2017-02-15-release-936fe19c63bf22cd50399c5cba1de4f0c2a339fa-release-snapshot-2017-02-17-0715.tgz).
     * To set up and use MAPP: untar it somewhere (say under `/where/ever/`, ie, creating `/where/ever/MAPP-2017-02-15-release-936fe19c63bf22cd50399c5cba1de4f0c2a339fa/`), and follow the instructions in the file `00-READ-THIS-FIRST` within.
     * Note: the tarball contains soft links, extracting which correctly is important. On OSX and Windows, the default archive extraction tools typically mess these up, so try the following instead:
