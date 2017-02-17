@@ -17,4 +17,4 @@ There are two ways you can get MAPP:
     * To set up and use MAPP: untar it somewhere (say under `/where/ever/`, ie, creating `/where/ever/MAPP-2017-02-15-release-936fe19c63bf22cd50399c5cba1de4f0c2a339fa/`), and follow the instructions in the file `00-READ-THIS-FIRST` within.
     * Note: the tarball contains soft links, extracting which correctly is important. On OSX and Windows, the default archive extraction tools typically mess these up, so try the following instead:
         * OSX: open a terminal and give the command `tar zxvf /var/tmp/MAPP-2017-02-15-release-936fe19c63bf22cd50399c5cba1de4f0c2a339fa-release-snapshot-2017-02-17-0715.tgz`
-        * Windows: use 7zip to extract. Get 7zip  [here]* (http://www.7-zip.org/download.html).
+        * Windows: use 7zip to extract. Get 7zip  [here](http://www.7-zip.org/download.html).
