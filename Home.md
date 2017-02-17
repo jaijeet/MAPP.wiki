@@ -10,3 +10,7 @@ MAPP is meant for quick and convenient _prototyping_ in a MATLAB/Octave environm
 
 
 MAPP has been developed at Berkeley in [Jaijeet Roychowdhury](http://potol.eecs.berkeley.edu/~jr/)'s group as an open source project released under the [GPL](http://www.gnu.org/licenses/gpl-3.0.html) on github. (Alternative licensing models are also available, please email <jr@berkeley.edu> for details.)  MAPP development has been funded primarily by the [NSF NEEDS project](http://needs.nanohub.org).
+
+There are two ways you can get MAPP:
+* `git clone` this repository (recommended); it should automatically check out the current release branch. Then follow the instructions in `0-README`.
+* two
