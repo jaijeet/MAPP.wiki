@@ -1,4 +1,4 @@
-#Berkeley Model and Algorithm Prototyping Platform (MAPP)
+#The Berkeley Model and Algorithm Prototyping Platform (MAPP)
 
 __Berkeley MAPP__ is a [MATLAB](http://www.mathworks.com/products/matlab)-based platform for prototyping numerical models and simulation algorithms. MAPP also runs on [Octave](https://www.gnu.org/software/octave/).
 
