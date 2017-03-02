@@ -2,7 +2,7 @@
 
 __Berkeley MAPP__ is a [MATLAB](http://www.mathworks.com/products/matlab)-based platform for prototyping numerical models and simulation algorithms. MAPP also runs on [Octave](https://www.gnu.org/software/octave/).
 
-MAPP _eases the process of developing new device models and simulation algorithms_, especially for those who do not have an extensive background in compact modelling or experience coding algorithms in simulators. Towards this end, MAPP features a MATLAB/Octave-based executable format (ModSpec) that makes it easy to describe new devices and to prototype them in simulation quickly and conveniently. 
+MAPP eases the process of developing new device models and simulation algorithms, especially for those who do not have an extensive background in compact modelling or experience coding algorithms in simulators. Towards this end, MAPP features a MATLAB/Octave-based executable format (ModSpec) that makes it easy to describe new devices and to prototype them in simulation quickly and conveniently. 
 
 Interconnections between devices can be specified using a MATLAB/Octave-based netlist description language similar to that of [SPICE](http://en.wikipedia.org/wiki/SPICE). MAPP features online help to help new users get started and to provide more advanced users information about internal structuring and available functions.
 
