@@ -1,6 +1,6 @@
 #The Berkeley Model and Algorithm Prototyping Platform (MAPP)
 
-__Berkeley MAPP__ is a [MATLAB](http://www.mathworks.com/products/matlab)-based platform for prototyping numerical models and simulation algorithms. MAPP also runs on [Octave](https://www.gnu.org/software/octave/).
+__Berkeley MAPP__ is a [MATLAB](http://www.mathworks.com/products/matlab)-based platform for prototyping numerical models and simulation algorithms. MAPP also runs in [Octave](https://www.gnu.org/software/octave/).
 
 MAPP eases the process of developing new device models and simulation algorithms, especially for those who do not have an extensive background in compact modelling or experience coding algorithms in simulators. Towards this end, MAPP features a MATLAB/Octave-based executable format, [ModSpec](https://doi.org/10.1109/ICCAD.2011.6105356), that makes it easy to describe new devices and to prototype them in simulation quickly and conveniently. A translator, [VAPP](https://github.com/jaijeet/VAPP/wiki), translates device models from [Verilog-A](https://en.wikipedia.org/wiki/Verilog-AMS) to ModSpec for use with MAPP.
 
